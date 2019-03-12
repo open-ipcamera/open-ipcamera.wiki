@@ -3,7 +3,7 @@ IT Security is a HUGE topic, and I've tried to build it into the design of _**op
 **Local Access**:
 ---
 - Nobody should be able to approach a camera without being either recorded by it, or another camera covering an approach to it.
-- These _**Raspberry Pi**_'s contain unencrypted password data.  Although _**open-ipcamera**_ encrypts _**variables-secure.sh**_ clear-text passwords exist in configuration files for the Dropbox API Access Token, _**/etc/motion/motion.conf**_ and the smtp relay user in _**/etc/msmtprc**_.  Anybody who could gain physical possession of the Pi could see what's on the Pi's MicroSD card.  However, you'd have a picture of the person tampering with the camera and could then change these logins immediately. Position cameras beyond easy reach.
+- These _**Raspberry Pi**_'s contain unencrypted password data.  Although _**open-ipcamera**_ encrypts _**variables-secure.sh**_, clear-text passwords do exist in configuration files for the Dropbox API Access Token, _**/etc/motion/motion.conf**_ and the smtp relay user in _**/etc/msmtprc**_.  Anybody who could gain physical possession of the Pi could see what's on the Pi's MicroSD card.  However, you'd have a picture of the person tampering with the camera and could then change these logins immediately. Position cameras beyond easy reach.
 
 **Remote Access**
 ---
