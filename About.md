@@ -1,4 +1,4 @@
-Given my former experience in Law Enforcement- I served with the _**NYPD**_ before moving to England- and my current profession as a _**Linux & Network Engineer**_, I guess a project such as this seemed a natural fit for my unique mix of life skills & experience.
+Given my former experience in Law Enforcement- I served with the _**NYPD**_ before moving to England- and my current profession as a _**Linux & Network Engineer**_, a project such as this would seem to be a natural fit for my unique mix of life skills & experience.
 
 In addition to solving the problem of Network Cameras including hidden backdoors in their products, this project also presented an opportunity for transferring my Linux experience on a much wider scale.  I've trained technologists in both _**India**_ & _**Africa**_ during my _**almost 20 year career**_, but a solution such as this which uses cheap commodity hardware such as a _**Raspberry Pi**_, has a much greater potential to reach a wider audience than I've achieved to date working in Large Enterprise Linux shops.
 
