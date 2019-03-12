@@ -5,6 +5,7 @@ If your organization requires assistance tailoring & scaling _**open-ipcamera**_
 - IPv4/IPv6 Networking: Setting up Networking infrastructure, including POE switching to power the cameras
 - IPv4/IPv6 Firewall configuration
 - SMTP Mail Relay server configuration required for alerting
+- Configure GPG Public Key Encryption
 - Coding bespoke _**open-ipcamera**_ features for your organization's specific use-case(s)
 - Linux training for IT staff to maintain the _**open-ipcamera**_ solution in-house
 
