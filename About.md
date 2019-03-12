@@ -6,5 +6,5 @@ Equally, a project such as this presents opportunities for _**collaborating with
 
 Anyhoo, just a brief intro about myself as the founder of the _**open-ipcamera**_ project and what I hope I, erm, "_**we**_"- can achieve with it-
 
--Terrence Houlahan
+-Terrence Houlahan\
 [Linkedin Profile](https://www.linkedin.com/in/terrencehoulahan/)
