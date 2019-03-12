@@ -4,7 +4,7 @@ In addition to solving the problem of Network Cameras including hidden backdoors
 
 Equally, a project such as this presents opportunities for _**collaborating with fellow Linux-heads**_.  Indeed, that's why I like _**working as a consultant Linux & Network Engineer**_.  My skills are the sum of all the good folks I've worked with over the year.
 
-Anyhoo, hope folks find this useful.
+Anyhoo, just a brief intro about myself as the founder of the _**open-ipcamera**_ project and what I hope I, erm, "_**we**_"- can achieve with it-
 
 -Terrence Houlahan
 
