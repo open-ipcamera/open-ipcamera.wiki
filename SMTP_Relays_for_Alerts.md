@@ -6,3 +6,5 @@ There are (2) Options for receiving alerts from your _**open-ipcamera**_:
 - **Option B**: **gSuite Mail Account**. Easiest. Enable relaying in your gSuite account and plug-in login details to _**variables-secure.sh**_. Setup a dedicated gSuite account to avoid compromise of business mail were this account compromised.
 
 Dropbox will still shift the pictures up to your account even without a mail relay, but you just wouldn't be notified of a detection event.  You could periodically just check for pictures in the Dropbox app on your phone, but obviously you will not know about detection events in real-time.
+
+**Trust me:** the alerting feature is slick and you want it.
