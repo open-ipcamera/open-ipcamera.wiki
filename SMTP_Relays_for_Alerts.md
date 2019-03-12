@@ -1,4 +1,4 @@
-_**open-ipcamera**_ does *NOT* require a mail relay to be configured.  However, if you want to receive motion detection & heat alerts, as well as receive an email telling you the address your _**open-ipcamera**_ was assigned on a network, details for a working mail relay must be provided in _**variables-secure.sh**_ prior to installing open-ipcamera.
+_**open-ipcamera**_ does **NOT** require a mail relay to be configured.  However, if you want to receive motion detection & heat alerts, as well as receive an email telling you the address your _**open-ipcamera**_ was assigned on a network, details for a working mail relay must be provided in _**variables-secure.sh**_ prior to installing open-ipcamera.
 
 There are (2) Options for receiving alerts from your _**open-ipcamera**_:
 ---
