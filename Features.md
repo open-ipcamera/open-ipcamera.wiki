@@ -1,5 +1,5 @@
 # open-ipcamera FEATURES:
----
+You won't find this many features in expense network cameras marketed to enterprise:
 - **Update in-place** functionality:  No need to uninstall/re-install when a new release is cut
 - Automatically configures IPv4 & IPv6 addressing in any required config files
 - Camera emails you its' address so you can locate it on a network without a local connection
@@ -22,3 +22,5 @@
 - Disables boot splash screen so errors can be observed as host rises-up
 - Creates a graph showing the order SystemD services rise-up in to aid in troubleshooting
 - Troubleshooting script automates fault analysis (to a degree) using a structured approach
+
+And best of all: _**No back door installed on your cameras from dishonest vendors!**_. You can review the code that configures your camera and be 200% sure you're the only one with access to it!  
