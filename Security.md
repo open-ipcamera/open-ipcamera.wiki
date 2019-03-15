@@ -9,7 +9,7 @@ IT Security is a HUGE topic, and I've tried to build it into the design of _**op
 ---
 - **Firewall configuration** is **NOT** configured by _**open-ipcamera**_.  You need to restrict remote access in your cameras in your firewall.  If you have IPv6 connectivity, don't forget to whack some rules in the IPv6 FW tables if your cameras are receiving _**IPv6 Global Unicast network addresses**_.  These are world-reachable and do not sit behind a NAT.
 - Join _**open-ipcameras**_ to their own subnet in a DMZ, where you can initiate connections to them, but they cannot initiate a new connection back to your side of the FW.
-- SSH Public Key Authentication is configure by _**open-ipcamera**_.  It's strongly advised you do not enable passwords in SSH. Key-based authentication access
+- SSH Public Key Authentication is configure by _**open-ipcamera**_.  It's strongly advised you do not enable passwords in SSH. Stay with Key-based authentication access
 - Use Complex passwords for applications.  Don't use silly passwords for _**Motion**_ (the Motion Detection & video streaming app used by _**open-ipcamera**_), or you risk a third-party potentially having parity access to your video streams as yourself in which case your security has now become a liability.  Bad guys can monitor your cameras to be sure you're not around and visit your premises ;-)
 
 **Security Updates**:
