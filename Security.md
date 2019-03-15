@@ -16,4 +16,6 @@ IT Security is a HUGE topic, and I've tried to build it into the design of _**op
 ---
 _**open-ipcamera**_ has the facility to be upgraded in-place. It uses _**Semantic Versioning**_ with the following format: _**MajorRevisions**_._**MinorRevisions**_._**PatchNumber**_  The last two digits are _**PatchNumber**_ and show an update for some bug or security error, whereas any increase in the first two sets of digits indicate new features/improvements of some degree. When you run the upgrade, the tag of the new release is printed detailing what the changes were so you can make an informed decision whether to proceed with the update.
 
+Consultancy is available if you either need help configuring security, or validating your own measure don't have holes in them: [Consultancy_Wiki_Page](https://github.com/open-ipcamera/open-ipcamera/wiki/Consultancy)
+
 Anyway, just some things to consider when setting up your _**open-ipcamera**_ installations
